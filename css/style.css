@@ -1,0 +1,57 @@
+body {
+  font-family: 'Comfortaa', sans-serif;
+  background-image: linear-gradient(to bottom right, #2F5755, #D9E9CF);
+  min-height: 100vh;
+  margin: 0;
+  color: #DEE8CE;
+}
+.hero-box {
+  background-color: rgba(238, 239, 224, 0.1);
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  font-family: "Playwrite US Modern", cursive;
+  font-weight: 300;
+  font-size: 48px;
+  color: #EEEFE0;
+  margin: 40px 0;
+}
+
+.micro-description {
+  font-size: 20px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 20px auto 40px auto;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 50px 0;
+}
+
+.footer-nav a {
+  font-family: 'Comfortaa', sans-serif;
+  font-size: 20px;
+  text-decoration: none;
+  color: #EEEFE0;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color: #b3c99c;
+}
+
+.icons {
+  font-size: 40px;
+  color: #EEEFE0;
+  margin-top: 20px;
+  text-align: center;
+}
